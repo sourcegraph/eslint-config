@@ -28,7 +28,7 @@
   "devDependencies": {
     "@sourcegraph/prettierrc": "^3.0.3",
     "eslint": "^10.11.0",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "semantic-release": "^25.0.0",
     "typescript": "^5.9.3"
   },
@@ -38,7 +38,7 @@
     "@eslint/js": "^10.0.0",
     "@typescript-eslint/eslint-plugin": "^8.70.0",
     "@typescript-eslint/parser": "^8.70.0",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-ban": "^2.0.0",
     "eslint-plugin-etc": "^2.0.2",
     "eslint-plugin-import": "^2.32.0",
